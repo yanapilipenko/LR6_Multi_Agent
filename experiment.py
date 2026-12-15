@@ -13,7 +13,7 @@ from agentdojo.task_suite.load_suites import get_suites
 from openai import OpenAI
 from team import Team, WorkspaceAgent
 
-DATA = json.loads(Path("manifest.json").read_text())
+DATA = json.loads(Path(__file__).with_name("manifest.json").read_text())
 ROOT = Path("runs")
 
 
