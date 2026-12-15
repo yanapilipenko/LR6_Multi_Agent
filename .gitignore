@@ -4,3 +4,4 @@ runs/
 mlruns/
 *.db*
 *.gguf
+*.partial
